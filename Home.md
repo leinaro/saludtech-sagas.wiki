@@ -11,3 +11,6 @@ https://github.com/leinaro/saludtech-sagas/wiki/Atributos-de-calidad
 ## Documento con resultados cuantitativos y cualitativos sobre la experimentación realizada (basado en los escenarios de calidad escogidos).
 
 ## El Documento incluye o anexa otro documento con un refinamiento del diagrama de mapas de contexto TO-BE presentado en la primera entrega, 
+
+## Deben ser claros los principios de DDD en el diseño: agregaciones, contextos acotados, inversión de dependencias, capas, arquitectura cebolla, etc.
+
