@@ -16,7 +16,22 @@ Este enfoque facilita la optimización de las interacciones entre el frontend y 
 
 ## Documento con resultados cuantitativos y cualitativos sobre la experimentación realizada (basado en los escenarios de calidad escogidos).
 
-## El Documento incluye o anexa otro documento con un refinamiento del diagrama de mapas de contexto TO-BE presentado en la primera entrega, 
+## Refinamiento de diagramas:
+### Vista Contexto Modelo C&C
+![contexto](https://github.com/user-attachments/assets/e02cf07f-ccc8-4b2a-be51-71bf44eaf3f3)
+
+### Vista Funcional Modelo C&C
+
+Componentes SAGA Orquestador 
+![SagaOrquestadorjpg](https://github.com/user-attachments/assets/34d0689d-ae29-4bfe-a6a0-6f2d4454a4a5)
+
+componenetes BFF
+![bff](https://github.com/user-attachments/assets/daf2d0d6-a4e3-4247-a4bb-aaf5c0663258)
+
+### Vista Funcional Modelo Módulo
+![modulo](https://github.com/user-attachments/assets/1272305e-2c2e-4683-8ab0-9ebdb299613f)
+
+
 
 ## Deben ser claros los principios de DDD en el diseño: agregaciones, contextos acotados, inversión de dependencias, capas, arquitectura cebolla, etc.
 Implementación de Microservicios con Principios de DDD y Arquitectura Hexagonal
