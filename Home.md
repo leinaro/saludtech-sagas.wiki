@@ -6,7 +6,9 @@ https://github.com/leinaro/saludtech-sagas/wiki/Atributos-de-calidad
 
 ## 2. Link al video
 
-## 3. Desarrolló un BFF que sirve como base para el API de CSaaS y todos los servicios fueron desplegados en una plataforma de preferencia.
+## 3. Link al repositorio
+
+## 4. Desarrolló un BFF que sirve como base para el API de CSaaS y todos los servicios fueron desplegados en una plataforma de preferencia.
 
 Cada microservicio ha sido diseñado siguiendo el patrón Backend for Frontend (BFF), lo que permite especializar y agrupar los endpoints de acuerdo con los requisitos específicos de los diferentes clientes que consumen los servicios.
 
@@ -14,9 +16,9 @@ Este enfoque facilita la optimización de las interacciones entre el frontend y 
 
 ![image](https://github.com/user-attachments/assets/5c6dd868-af41-4449-8882-9323d4db7aab)
 
-## 4. Documento con resultados cuantitativos y cualitativos sobre la experimentación realizada (basado en los escenarios de calidad escogidos).
+## 5. Documento con resultados cuantitativos y cualitativos sobre la experimentación realizada (basado en los escenarios de calidad escogidos).
 
-## 5. Refinamiento de diagramas:
+## 6. Refinamiento de diagramas:
 ### Vista Contexto Modelo C&C
 ![contexto](https://github.com/user-attachments/assets/e02cf07f-ccc8-4b2a-be51-71bf44eaf3f3)
 
@@ -33,7 +35,7 @@ componenetes BFF
 
 
 
-## 6. Deben ser claros los principios de DDD en el diseño: agregaciones, contextos acotados, inversión de dependencias, capas, arquitectura cebolla, etc.
+## 7. Deben ser claros los principios de DDD en el diseño: agregaciones, contextos acotados, inversión de dependencias, capas, arquitectura cebolla, etc.
 Implementación de Microservicios con Principios de DDD y Arquitectura Hexagonal
 En el desarrollo del sistema, se aplicaron principios de Domain-Driven Design (DDD), estableciendo contextos acotados y adoptando arquitectura hexagonal con el objetivo de desacoplar la lógica de negocio de las interfaces externas. Como resultado, se diseñó un repositorio compuesto por cinco microservicios especializados, cada uno con una responsabilidad clara dentro del ecosistema:
 
