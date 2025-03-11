@@ -1,4 +1,4 @@
-# Atributos de calidad
+
 
 
 Atributo de calidad 1: Escalabilidad
